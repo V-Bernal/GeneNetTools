@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+title: GeneNetTools
+type: software
+repository: https://github.com/V-Bernal/GeneNetTools
+identifiers:
+- type: other
+  value: genenettools
+  description: bio.tools
+license: Not licensed
+keywords:
+- term: Gene expression
+  uri: http://edamontology.org/topic_0203
+- term: Molecular interactions, pathways and networks
+  uri: http://edamontology.org/topic_0602
+- term: Statistics and probability
+  uri: http://edamontology.org/topic_2269
+- term: RNA-Seq
+  uri: http://edamontology.org/topic_3170
+- term: Microarray experiment
+  uri: http://edamontology.org/topic_3518
+abstract: Tests for Gaussian graphical models with shrinkage.
+message: If you use this software, please cite it and the Primary publications below.
+references:
+- doi: 10.1093/bioinformatics/btac657
+  title: 'GeneNetTools: tests for Gaussian graphical models with shrinkage.'
+  authors:
+  - first_name: Victor
+    last_name: Bernal
+  - first_name: Venustiano
+    last_name: Soancatl-Aguilar
+  - first_name: Jonas
+    last_name: Bulthuis
+  - first_name: Victor
+    last_name: Guryev
+  - first_name: Peter
+    last_name: Horvatovich
+  - first_name: Marco
+    last_name: Grzegorczyk
+  year: 2022
+  page_start: 5049
+  page_end: 5054
+  pub_type: article
+preferred-citation:
+  doi: 10.1093/bioinformatics/btac657
+  title: 'GeneNetTools: tests for Gaussian graphical models with shrinkage.'
+  authors:
+  - first_name: Victor
+    last_name: Bernal
+  - first_name: Venustiano
+    last_name: Soancatl-Aguilar
+  - first_name: Jonas
+    last_name: Bulthuis
+  - first_name: Victor
+    last_name: Guryev
+  - first_name: Peter
+    last_name: Horvatovich
+  - first_name: Marco
+    last_name: Grzegorczyk
+  year: 2022
+  page_start: 5049
+  page_end: 5054
+  pub_type: article
